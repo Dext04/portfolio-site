@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About -- KG Studio</title>
+    <meta name="description" content="Learn about KG Studio, a web developer and UI/UX designer specializing in fast, beautiful websites for businesses worldwide.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="page-transition" id="pageTransition"></div>
+
+    <!-- Navigation -->
+    <header class="nav" id="nav">
+        <div class="nav__container">
+            <a href="index.html" class="nav__logo">KG<span class="nav__logo-dot">.</span></a>
+            <nav class="nav__links" id="navLinks">
+                <a href="index.html" class="nav__link">Home</a>
+                <a href="work.html" class="nav__link">Work</a>
+                <a href="about.html" class="nav__link nav__link--active">About</a>
+                <a href="contact.html" class="nav__link nav__link--cta">Let's Talk</a>
+            </nav>
+            <div class="nav__right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+                <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header__content reveal">
+                <span class="section__label">About</span>
+                <h1 class="page-header__title">The Developer Behind the Code</h1>
+                <p class="page-header__subtitle">Crafting digital experiences that merge design thinking with technical precision.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Intro -->
+    <section class="about-intro section">
+        <div class="container">
+            <div class="about-intro__layout">
+                <div class="about-intro__photo reveal">
+                    <div class="about-intro__photo-frame">
+                        <div class="about-intro__photo-placeholder">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                                <circle cx="32" cy="24" r="12" stroke="#6366F1" stroke-width="2"/>
+                                <path d="M12 56c0-11 8.95-20 20-20s20 9 20 20" stroke="#6366F1" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <span>KG</span>
+                        </div>
+                        <div class="about-intro__photo-accent"></div>
+                    </div>
+                </div>
+                <div class="about-intro__text reveal">
+                    <h2>KG Studio</h2>
+                    <p class="about-intro__role">Web Developer & UI/UX Designer</p>
+                    <p>I am a web developer and designer who specializes in building fast, beautiful, and conversion-focused websites for businesses of all sizes. With a meticulous eye for detail and a deep understanding of modern web technologies, I deliver digital experiences that not only look stunning but perform exceptionally.</p>
+                    <p>Based in Turkey and available worldwide, I work closely with clients to understand their unique needs and translate business goals into effective web solutions. My approach combines clean, maintainable code with thoughtful user experience design -- ensuring every project exceeds expectations.</p>
+                    <p>Whether it is a custom web application, a corporate website, or a high-converting landing page, I am passionate about helping businesses establish a professional and impactful online presence.</p>
+                    <div class="about-intro__actions">
+                        <a href="contact.html" class="btn btn--primary">
+                            <span>Work With Me</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a href="#" class="btn btn--outline" id="downloadCV">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Approach -->
+    <section class="approach section section--alt">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">How I Work</span>
+                <h2 class="section__title">My Approach</h2>
+                <p class="section__subtitle">A proven 3-step process to turn your vision into reality</p>
+            </div>
+            <div class="approach__grid">
+                <div class="approach__card reveal">
+                    <span class="approach__num">01</span>
+                    <div class="approach__icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M16 12v4l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M22 6l2-2M10 6L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Understand</h3>
+                    <p>I start by deeply understanding your business, goals, target audience, and competitive landscape. Every successful project begins with thorough research and clear objectives.</p>
+                </div>
+                <div class="approach__card reveal">
+                    <span class="approach__num">02</span>
+                    <div class="approach__icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M4 12h24M12 12v16" stroke="currentColor" stroke-width="1.5"/><circle cx="22" cy="20" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Design</h3>
+                    <p>Every pixel is intentional, every interaction is smooth. I create designs that are not just visually appealing but strategically crafted to convert visitors into customers.</p>
+                </div>
+                <div class="approach__card reveal">
+                    <span class="approach__num">03</span>
+                    <div class="approach__icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M6 16l6 6L26 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Deliver</h3>
+                    <p>Fast deployment on modern infrastructure with ongoing support. I do not just hand off code -- I ensure everything works flawlessly in production and delivers measurable results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills section">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">Expertise</span>
+                <h2 class="section__title">Skills & Technologies</h2>
+                <p class="section__subtitle">The tools and technologies I use to build exceptional web experiences</p>
+            </div>
+            <div class="skills__grid">
+                <div class="skills__category reveal">
+                    <h3 class="skills__category-title">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 4l7 12L17 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        Frontend
+                    </h3>
+                    <div class="skills__list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skills__category reveal">
+                    <h3 class="skills__category-title">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+                        Design
+                    </h3>
+                    <div class="skills__list">
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Design Systems</span>
+                        <span class="skill-tag">Typography</span>
+                        <span class="skill-tag">Color Theory</span>
+                    </div>
+                </div>
+                <div class="skills__category reveal">
+                    <h3 class="skills__category-title">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="3" y="3" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 10h6M10 7v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        Tools
+                    </h3>
+                    <div class="skills__list">
+                        <span class="skill-tag">Git / GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Netlify</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+                <div class="skills__category reveal">
+                    <h3 class="skills__category-title">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8L10 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                        Other
+                    </h3>
+                    <div class="skills__list">
+                        <span class="skill-tag">SEO Optimization</span>
+                        <span class="skill-tag">WCAG Accessibility</span>
+                        <span class="skill-tag">Performance Tuning</span>
+                        <span class="skill-tag">Cal.com Integration</span>
+                        <span class="skill-tag">API Integration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="section section--alt">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">Journey</span>
+                <h2 class="section__title">Experience Highlights</h2>
+            </div>
+            <div class="timeline reveal">
+                <div class="timeline__item">
+                    <div class="timeline__dot"></div>
+                    <span class="timeline__year">2025 - Present</span>
+                    <h3 class="timeline__title">Freelance Web Developer & Designer</h3>
+                    <p class="timeline__desc">Building custom web solutions for clients worldwide. Specializing in conversion-focused websites, appointment systems, and corporate platforms.</p>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__dot"></div>
+                    <span class="timeline__year">2024 - 2025</span>
+                    <h3 class="timeline__title">Self-Taught Development Journey</h3>
+                    <p class="timeline__desc">Intensive study of modern web technologies, UI/UX design principles, and frontend frameworks. Built multiple portfolio projects and contributed to open-source.</p>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__dot"></div>
+                    <span class="timeline__year">2023 - 2024</span>
+                    <h3 class="timeline__title">Design Foundations</h3>
+                    <p class="timeline__desc">Studied design fundamentals, typography, color theory, and user experience principles. Developed a keen eye for visual detail and user-centered thinking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Visual -->
+    <section class="tools-visual section section--dark">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label section__label--light">Daily Drivers</span>
+                <h2 class="section__title section__title--light">Tools I Use</h2>
+            </div>
+            <div class="tools-visual__grid reveal">
+                <div class="tools-visual__item">
+                    <div class="tools-visual__icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="4" width="28" height="28" rx="6" fill="#007ACC" opacity="0.15"/><path d="M10 18h5v-6h3l-4.5-5L9 12h3v6H10zm16 0h-5v6h-3l4.5 5L27 24h-3v-6h2z" fill="#007ACC"/></svg>
+                    </div>
+                    <span>VS Code</span>
+                </div>
+                <div class="tools-visual__item">
+                    <div class="tools-visual__icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="4" width="28" height="28" rx="6" fill="#F24E1E" opacity="0.15"/><circle cx="14" cy="12" r="4" stroke="#F24E1E" stroke-width="1.5"/><circle cx="22" cy="12" r="4" stroke="#F24E1E" stroke-width="1.5"/><circle cx="14" cy="20" r="4" stroke="#F24E1E" stroke-width="1.5"/><rect x="18" y="16" width="8" height="8" rx="4" stroke="#F24E1E" stroke-width="1.5"/></svg>
+                    </div>
+                    <span>Figma</span>
+                </div>
+                <div class="tools-visual__item">
+                    <div class="tools-visual__icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="4" width="28" height="28" rx="6" fill="#24292e" opacity="0.15"/><path d="M18 8C12.48 8 8 12.48 8 14c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0118 12.8c.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10.01 10.01 0 0028 14c0-5.52-4.48-10-10-10z" fill="#fff"/></svg>
+                    </div>
+                    <span>GitHub</span>
+                </div>
+                <div class="tools-visual__item">
+                    <div class="tools-visual__icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="4" width="28" height="28" rx="6" fill="#000" opacity="0.1"/><path d="M18 10l-8 16h16L18 10z" fill="#fff" stroke="#333" stroke-width="1"/></svg>
+                    </div>
+                    <span>Vercel</span>
+                </div>
+                <div class="tools-visual__item">
+                    <div class="tools-visual__icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="4" width="28" height="28" rx="6" fill="#F05032" opacity="0.15"/><circle cx="18" cy="18" r="4" fill="#F05032"/><path d="M18 14v-4M18 22v4M14 18h-4M22 18h4" stroke="#F05032" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <span>Git</span>
+                </div>
+                <div class="tools-visual__item">
+                    <div class="tools-visual__icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="4" width="28" height="28" rx="6" fill="#00C7B7" opacity="0.15"/><path d="M11 18l3-7 3 7-3 7-3-7zm8 0l3-7 3 7-3 7-3-7z" fill="#00C7B7"/></svg>
+                    </div>
+                    <span>Netlify</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fun Facts -->
+    <section class="section">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">A Little More</span>
+                <h2 class="section__title">Quick Facts</h2>
+            </div>
+            <div class="fun-facts__grid">
+                <div class="fun-fact reveal">
+                    <span class="fun-fact__emoji">&#127758;</span>
+                    <p class="fun-fact__text">Based in <strong>Turkey</strong>, working with clients across the globe</p>
+                </div>
+                <div class="fun-fact reveal">
+                    <span class="fun-fact__emoji">&#9889;</span>
+                    <p class="fun-fact__text">Obsessed with <strong>web performance</strong> and sub-3s load times</p>
+                </div>
+                <div class="fun-fact reveal">
+                    <span class="fun-fact__emoji">&#127912;</span>
+                    <p class="fun-fact__text">Believe great <strong>design</strong> is invisible -- it just works</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section">
+        <div class="cta__bg-accent cta__bg-accent--1"></div>
+        <div class="cta__bg-accent cta__bg-accent--2"></div>
+        <div class="container">
+            <div class="cta__content reveal">
+                <span class="section__label">Collaborate</span>
+                <h2 class="cta__title">Let's work together</h2>
+                <p class="cta__text">I am always excited to take on new challenges and help businesses succeed online. Let's build something exceptional.</p>
+                <div class="cta__actions">
+                    <a href="contact.html" class="btn btn--primary btn--lg">
+                        <span>Get in Touch</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="mailto:kaanguldali4@gmail.com" class="btn btn--ghost">kaanguldali4@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__left">
+                    <a href="index.html" class="footer__logo">KG<span>.</span></a>
+                    <p class="footer__copy">&copy; 2026 KG Studio. All rights reserved.</p>
+                </div>
+                <div class="footer__links">
+                    <a href="index.html">Home</a>
+                    <a href="work.html">Work</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer__social">
+                    <a href="https://github.com/Dext04" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="mailto:kaanguldali4@gmail.com" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

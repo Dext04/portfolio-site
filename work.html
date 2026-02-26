@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Work -- KG Studio</title>
+    <meta name="description" content="Case studies and selected projects by KG Studio. Custom websites, web applications, and UI/UX design work.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div class="page-transition" id="pageTransition"></div>
+
+    <!-- Navigation -->
+    <header class="nav" id="nav">
+        <div class="nav__container">
+            <a href="index.html" class="nav__logo">KG<span class="nav__logo-dot">.</span></a>
+            <nav class="nav__links" id="navLinks">
+                <a href="index.html" class="nav__link">Home</a>
+                <a href="work.html" class="nav__link nav__link--active">Work</a>
+                <a href="about.html" class="nav__link">About</a>
+                <a href="contact.html" class="nav__link nav__link--cta">Let's Talk</a>
+            </nav>
+            <div class="nav__right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+                <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header__content reveal">
+                <span class="section__label">Portfolio</span>
+                <h1 class="page-header__title">Selected Work</h1>
+                <p class="page-header__subtitle">A look at my process, approach, and the results I deliver for clients across industries.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Tabs -->
+    <section class="section" style="padding-bottom:0">
+        <div class="container">
+            <div class="filter-tabs reveal" id="filterTabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="webdev">Web Dev</button>
+                <button class="filter-tab" data-filter="uiux">UI/UX</button>
+                <button class="filter-tab" data-filter="corporate">Corporate</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study 1: Healthcare -->
+    <section class="case-study section" id="case-1" data-category="webdev uiux">
+        <div class="container">
+            <div class="case-study__layout reveal">
+                <div class="case-study__visual">
+                    <div class="case-study__mockup">
+                        <div class="mockup__laptop">
+                            <div class="mockup__screen">
+                                <div class="mockup__ui mockup__ui--healthcare">
+                                    <div class="mockup__ui-header">
+                                        <div class="mockup__ui-nav"></div>
+                                    </div>
+                                    <div class="mockup__ui-hero">
+                                        <div class="mockup__ui-badge"></div>
+                                        <div class="mockup__ui-title"></div>
+                                        <div class="mockup__ui-subtitle"></div>
+                                    </div>
+                                    <div class="mockup__ui-cards">
+                                        <div class="mockup__ui-card">
+                                            <div class="mockup__ui-card-icon"></div>
+                                            <div class="mockup__ui-card-text"></div>
+                                            <div class="mockup__ui-card-text mockup__ui-card-text--short"></div>
+                                        </div>
+                                        <div class="mockup__ui-card">
+                                            <div class="mockup__ui-card-icon"></div>
+                                            <div class="mockup__ui-card-text"></div>
+                                            <div class="mockup__ui-card-text mockup__ui-card-text--short"></div>
+                                        </div>
+                                        <div class="mockup__ui-card">
+                                            <div class="mockup__ui-card-icon"></div>
+                                            <div class="mockup__ui-card-text"></div>
+                                            <div class="mockup__ui-card-text mockup__ui-card-text--short"></div>
+                                        </div>
+                                    </div>
+                                    <div class="mockup__blur-overlay"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-study__content">
+                    <span class="case-study__tag">Healthcare / Web Application</span>
+                    <h2 class="case-study__title">Healthcare Appointment System</h2>
+                    <p class="case-study__desc">Designed and developed a custom appointment booking system with Cal.com integration, resulting in a streamlined patient experience. Built with vanilla JS and deployed on Vercel for optimal performance.</p>
+
+                    <div class="case-study__tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Cal.com API</span>
+                        <span>Vercel</span>
+                    </div>
+
+                    <div class="case-study__results">
+                        <div class="case-study__result">
+                            <span class="case-study__result-number">+30%</span>
+                            <span class="case-study__result-label">Conversion rate improvement through optimized UX flow</span>
+                        </div>
+                    </div>
+
+                    <div class="case-study__process">
+                        <h4>Approach</h4>
+                        <div class="process-steps">
+                            <div class="process-step">
+                                <span class="process-step__num">01</span>
+                                <div>
+                                    <strong>Research</strong>
+                                    <p>Analyzed patient booking flows and identified key drop-off points in the existing process.</p>
+                                </div>
+                            </div>
+                            <div class="process-step">
+                                <span class="process-step__num">02</span>
+                                <div>
+                                    <strong>Design</strong>
+                                    <p>Created a streamlined 3-step booking interface with clear visual hierarchy and progress indicators.</p>
+                                </div>
+                            </div>
+                            <div class="process-step">
+                                <span class="process-step__num">03</span>
+                                <div>
+                                    <strong>Deploy</strong>
+                                    <p>Launched on Vercel with Cal.com integration, monitoring performance and iterating based on real user data.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study 2: Landscaping -->
+    <section class="case-study case-study--alt section" id="case-2" data-category="webdev">
+        <div class="container">
+            <div class="case-study__layout case-study__layout--reverse reveal">
+                <div class="case-study__visual">
+                    <div class="case-study__mockup">
+                        <div class="mockup__laptop">
+                            <div class="mockup__screen">
+                                <div class="mockup__ui mockup__ui--landscape">
+                                    <div class="mockup__ui-header mockup__ui-header--green">
+                                        <div class="mockup__ui-nav"></div>
+                                    </div>
+                                    <div class="mockup__ui-hero mockup__ui-hero--green">
+                                        <div class="mockup__ui-title"></div>
+                                        <div class="mockup__ui-subtitle"></div>
+                                        <div class="mockup__ui-btn"></div>
+                                    </div>
+                                    <div class="mockup__ui-gallery">
+                                        <div></div><div></div><div></div><div></div>
+                                    </div>
+                                    <div class="mockup__blur-overlay"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-study__content">
+                    <span class="case-study__tag">Small Business / Service Industry</span>
+                    <h2 class="case-study__title">Landscaping Service Platform</h2>
+                    <p class="case-study__desc">Built a comprehensive 8-page website for a landscaping company with service pages, gallery, estimate calculator, and online booking integration. Focused on mobile-first design for users searching on the go.</p>
+
+                    <div class="case-study__tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                        <span>Vercel</span>
+                    </div>
+
+                    <div class="case-study__results">
+                        <div class="case-study__result">
+                            <span class="case-study__result-number">8</span>
+                            <span class="case-study__result-label">Pages with integrated booking system and service gallery</span>
+                        </div>
+                    </div>
+
+                    <div class="case-study__process">
+                        <h4>Approach</h4>
+                        <div class="process-steps">
+                            <div class="process-step">
+                                <span class="process-step__num">01</span>
+                                <div>
+                                    <strong>Research</strong>
+                                    <p>Studied competitor landscaping sites and identified features that drive service inquiries.</p>
+                                </div>
+                            </div>
+                            <div class="process-step">
+                                <span class="process-step__num">02</span>
+                                <div>
+                                    <strong>Design</strong>
+                                    <p>Created a nature-inspired design system with intuitive service navigation and gallery layouts.</p>
+                                </div>
+                            </div>
+                            <div class="process-step">
+                                <span class="process-step__num">03</span>
+                                <div>
+                                    <strong>Deploy</strong>
+                                    <p>Delivered a complete 8-page site with estimate calculator and online booking functionality.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study 3: Investment Firm -->
+    <section class="case-study section" id="case-3" data-category="corporate webdev">
+        <div class="container">
+            <div class="case-study__layout reveal">
+                <div class="case-study__visual">
+                    <div class="case-study__mockup">
+                        <div class="mockup__laptop">
+                            <div class="mockup__screen">
+                                <div class="mockup__ui mockup__ui--finance">
+                                    <div class="mockup__ui-header mockup__ui-header--dark">
+                                        <div class="mockup__ui-nav"></div>
+                                    </div>
+                                    <div class="mockup__ui-hero mockup__ui-hero--dark">
+                                        <div class="mockup__ui-title"></div>
+                                        <div class="mockup__ui-subtitle"></div>
+                                    </div>
+                                    <div class="mockup__ui-stats">
+                                        <div class="mockup__ui-stat">
+                                            <div class="mockup__ui-stat-bar" style="height:65%"></div>
+                                        </div>
+                                        <div class="mockup__ui-stat">
+                                            <div class="mockup__ui-stat-bar" style="height:85%"></div>
+                                        </div>
+                                        <div class="mockup__ui-stat">
+                                            <div class="mockup__ui-stat-bar" style="height:50%"></div>
+                                        </div>
+                                        <div class="mockup__ui-stat">
+                                            <div class="mockup__ui-stat-bar" style="height:95%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="mockup__blur-overlay"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-study__content">
+                    <span class="case-study__tag">Finance / Corporate</span>
+                    <h2 class="case-study__title">Investment Firm Corporate Website</h2>
+                    <p class="case-study__desc">Developed a WCAG 2.1 AA compliant corporate website for an asset management firm. 7-page site with Tailwind CSS, accessibility-first approach, and SEO optimization for maximum organic visibility.</p>
+
+                    <div class="case-study__tech">
+                        <span>HTML5</span>
+                        <span>Tailwind CSS</span>
+                        <span>JavaScript</span>
+                        <span>WCAG 2.1 AA</span>
+                    </div>
+
+                    <div class="case-study__results">
+                        <div class="case-study__result">
+                            <span class="case-study__result-number">&lt;3s</span>
+                            <span class="case-study__result-label">Load times with full accessibility compliance</span>
+                        </div>
+                    </div>
+
+                    <div class="case-study__process">
+                        <h4>Approach</h4>
+                        <div class="process-steps">
+                            <div class="process-step">
+                                <span class="process-step__num">01</span>
+                                <div>
+                                    <strong>Research</strong>
+                                    <p>Audited existing financial industry sites for accessibility gaps and user experience patterns.</p>
+                                </div>
+                            </div>
+                            <div class="process-step">
+                                <span class="process-step__num">02</span>
+                                <div>
+                                    <strong>Design</strong>
+                                    <p>Built an accessibility-first design system with high-contrast components and keyboard navigation.</p>
+                                </div>
+                            </div>
+                            <div class="process-step">
+                                <span class="process-step__num">03</span>
+                                <div>
+                                    <strong>Deploy</strong>
+                                    <p>Achieved full WCAG 2.1 AA compliance verified through automated and manual testing.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming Soon Projects -->
+    <section class="coming-soon section section--alt">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">In Progress</span>
+                <h2 class="section__title">Currently Working On</h2>
+                <p class="section__subtitle">Exciting new projects in the pipeline</p>
+            </div>
+            <div class="coming-soon__grid">
+                <div class="coming-soon__card reveal">
+                    <div class="coming-soon__mockup">
+                        <div class="coming-soon__lock">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                        </div>
+                        <div class="coming-soon__laptop">
+                            <div class="coming-soon__screen">
+                                <div class="coming-soon__placeholder">
+                                    <div class="coming-soon__spinner"></div>
+                                    <span>Project in Progress</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="coming-soon__info">
+                        <span class="coming-soon__badge">
+                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><circle cx="5" cy="5" r="4" stroke="currentColor" stroke-width="1"/></svg>
+                            Coming Soon
+                        </span>
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-featured online store with product management, cart system, and payment integration.</p>
+                    </div>
+                </div>
+                <div class="coming-soon__card reveal">
+                    <div class="coming-soon__mockup">
+                        <div class="coming-soon__lock">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                        </div>
+                        <div class="coming-soon__laptop">
+                            <div class="coming-soon__screen">
+                                <div class="coming-soon__placeholder">
+                                    <div class="coming-soon__spinner"></div>
+                                    <span>Project in Progress</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="coming-soon__info">
+                        <span class="coming-soon__badge">
+                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><circle cx="5" cy="5" r="4" stroke="currentColor" stroke-width="1"/></svg>
+                            Coming Soon
+                        </span>
+                        <h3>SaaS Dashboard Redesign</h3>
+                        <p>Complete UI overhaul for a SaaS analytics platform with data visualization components.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Showcase -->
+    <section class="showcase section">
+        <div class="container">
+            <div class="section__header reveal">
+                <span class="section__label">Technical Expertise</span>
+                <h2 class="section__title">UI / Technical Showcase</h2>
+                <p class="section__subtitle">Design systems, components, and patterns I build into every project</p>
+            </div>
+            <div class="showcase__grid">
+                <div class="showcase__card reveal">
+                    <div class="showcase__preview showcase__preview--colors">
+                        <div class="showcase__color-grid">
+                            <div class="showcase__swatch" style="background:#0F172A"></div>
+                            <div class="showcase__swatch" style="background:#1E293B"></div>
+                            <div class="showcase__swatch" style="background:#6366F1"></div>
+                            <div class="showcase__swatch" style="background:#06B6D4"></div>
+                            <div class="showcase__swatch" style="background:#10B981"></div>
+                            <div class="showcase__swatch" style="background:#8B5CF6"></div>
+                        </div>
+                        <div class="showcase__type-specimen">
+                            <span class="showcase__type-display">Aa</span>
+                            <div class="showcase__type-stack">
+                                <span style="font-weight:700">Sora Bold</span>
+                                <span style="font-weight:400">DM Sans Regular</span>
+                                <span style="font-family:'JetBrains Mono',monospace;font-size:0.85em">JetBrains Mono</span>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Style Guide & Design System</h3>
+                    <p>Every project starts with a comprehensive design system -- color palette, typography scale, spacing tokens, and component library.</p>
+                </div>
+                <div class="showcase__card reveal">
+                    <div class="showcase__preview showcase__preview--nav">
+                        <div class="showcase__nav-demo">
+                            <div class="showcase__nav-bar-demo">
+                                <div class="showcase__nav-logo-demo"></div>
+                                <div class="showcase__nav-links-demo">
+                                    <div></div><div></div><div></div><div class="showcase__nav-link-active"></div>
+                                </div>
+                                <div class="showcase__nav-burger-demo">
+                                    <span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="showcase__nav-mobile-demo">
+                                <div></div><div></div><div></div><div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>Modern Navigation Components</h3>
+                    <p>Responsive navigation with smooth scroll, sticky header behavior, mobile hamburger menu, and accessible keyboard navigation.</p>
+                </div>
+                <div class="showcase__card reveal">
+                    <div class="showcase__preview showcase__preview--form">
+                        <div class="showcase__form-demo">
+                            <div class="showcase__input-demo">
+                                <div class="showcase__input-label"></div>
+                                <div class="showcase__input-field">
+                                    <div class="showcase__input-text"></div>
+                                </div>
+                            </div>
+                            <div class="showcase__input-demo">
+                                <div class="showcase__input-label"></div>
+                                <div class="showcase__input-field showcase__input-field--focus">
+                                    <div class="showcase__input-text showcase__input-text--typing"></div>
+                                    <div class="showcase__input-cursor"></div>
+                                </div>
+                            </div>
+                            <div class="showcase__input-demo">
+                                <div class="showcase__input-label"></div>
+                                <div class="showcase__input-field showcase__input-field--success">
+                                    <div class="showcase__input-text"></div>
+                                    <svg class="showcase__check" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8l4 4 6-6" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                            <div class="showcase__btn-demo"></div>
+                        </div>
+                    </div>
+                    <h3>Form UX Patterns</h3>
+                    <p>Clean form design with real-time validation, clear error states, accessible labels, and optimized tab order for fast completion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section section--dark">
+        <div class="cta__bg-accent cta__bg-accent--1"></div>
+        <div class="cta__bg-accent cta__bg-accent--2"></div>
+        <div class="container">
+            <div class="cta__content reveal">
+                <span class="section__label section__label--light">Start a Project</span>
+                <h2 class="cta__title cta__title--light">Have a project in mind?</h2>
+                <p class="cta__text cta__text--light">I'm currently available for new projects. Let's discuss how I can help your business succeed online.</p>
+                <div class="cta__actions">
+                    <a href="contact.html" class="btn btn--primary btn--lg">
+                        <span>Get in Touch</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="mailto:kaanguldali4@gmail.com" class="btn btn--ghost" style="color:rgba(255,255,255,0.5)">kaanguldali4@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__left">
+                    <a href="index.html" class="footer__logo">KG<span>.</span></a>
+                    <p class="footer__copy">&copy; 2026 KG Studio. All rights reserved.</p>
+                </div>
+                <div class="footer__links">
+                    <a href="index.html">Home</a>
+                    <a href="work.html">Work</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer__social">
+                    <a href="https://github.com/Dext04" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="mailto:kaanguldali4@gmail.com" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
